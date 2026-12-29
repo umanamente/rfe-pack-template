@@ -1,0 +1,22 @@
+name: Check the pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false }
+      # Waits for your first picture.
+      - if: hashFiles('Mod/Skin/**/*.png', 'Mod/Skin/**/*.xml', 'Mod/Skin/**/*.glsl') != ''
+        uses: umanamente/rfe-pack-studio@v1
+        with: { pack: Mod }
