@@ -18,7 +18,7 @@ You do not need GitHub to make a pack. The game creates one too: open the mod se
 | `Art/` | Your sources, such as SVG, PSD or Blender files |
 | `Samples/` | The original pictures. They stay on your computer |
 
-The [license of the mod](https://github.com/umanamente/rimfactory-evolved/blob/main/LICENSE), section 2.1, allows only changed pictures in public, so do not publish the samples.
+The [license of the mod](https://github.com/umanamente/rimfactory-evolved/blob/main/LICENSE), section 2.1, allows its pictures, changed or not, in a free pack for the mod, but not in other mods or projects. A pack needs only the files that you change, so Git leaves the samples out.
 
 ## Look at the machines
 
@@ -32,3 +32,7 @@ GitHub runs the same code in the tab **Actions** after every push and names the 
 2. Put a `Preview.png` below 1 MB in its `About` folder.
 3. Open the mod list in the game, select your pack and upload it to the Steam Workshop.
 4. [Add the pack to the list](https://github.com/umanamente/rimfactory-evolved/tree/main/RetexturePacks#add-a-pack-to-the-list) that players see in the game.
+
+## License
+
+The files of this template are under the [MIT License](LICENSE). Your pack does not have to be: replace or delete the file `LICENSE`.
