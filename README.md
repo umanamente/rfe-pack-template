@@ -20,6 +20,10 @@ You do not need GitHub to make a pack. The game creates one too: open the mod se
 
 The [license of the mod](https://github.com/umanamente/rimfactory-evolved/blob/main/LICENSE), section 2.1, allows its pictures, changed or not, in a free pack for the mod, but not in other mods or projects. A pack needs only the files that you change, so Git leaves the samples out.
 
+## Add an icon
+
+Every pack has an icon: `Mod/About/ModIcon.png`, a PNG picture of 128 × 128 pixels, best with a transparent ground. Players see it in the mod list of the game and on the website, often only 32 pixels wide, so choose a simple picture. The [Pack Studio](https://github.com/umanamente/rfe-pack-studio/releases/latest) makes the file from any picture: open the pack and select **Add an icon** at the top.
+
 ## Look at the machines
 
 Download the [Pack Studio](https://github.com/umanamente/rfe-pack-studio/releases/latest) and drop the folder `Mod` on its `Start.cmd`. It shows your machines at work without the game.
